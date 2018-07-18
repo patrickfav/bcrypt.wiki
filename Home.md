@@ -1,3 +1,3 @@
 Welcome to the bcrypt wiki!
 
-* [Benchmark]()
+* [[Benchmark]]
