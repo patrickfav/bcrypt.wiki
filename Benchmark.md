@@ -2,6 +2,7 @@
 
 * Hardware: i5-6300u, 8GB Ram
 * Software: Java 1.8.0_172 (Oracle Corporation), Windows 10 (10.0)
+* Tool-Version: 0.4.0
 
 | 3     rounds |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
 | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
