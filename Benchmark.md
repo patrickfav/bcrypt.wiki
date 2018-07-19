@@ -91,6 +91,18 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 | BC           |  50.06    ms |  128.4    ms |  202.93   ms |  408.63   ms |  1540.98  ms |  3086.58  ms |  6670.66  ms |  13826.56 ms |
 
 
+#### Moto G5
+
+* Hardware: cedric
+* Software: SDK 24, NPPS25.137-72-4
+* Tool-Version: 0.4.0 (250 rounds max)
+
+|              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+| FavreBcrypt  |  36.47    ms |  141.48   ms |  282.14   ms |  562.0    ms |  1122.04  ms |  2242.84  ms |  8985.64  ms |  17942.12 ms |
+| JBcrypt      |  36.08    ms |  142.58   ms |  284.33   ms |  567.27   ms |  1133.36  ms |  2265.74  ms |  9096.0   ms |  18125.28 ms |
+| BC           |  56.6     ms |  222.89   ms |  444.54   ms |  886.62   ms |  1773.0   ms |  3546.03  ms |  14178.62 ms |  28354.52 ms |
+
 #### Pixel 2 SDK 27 Emulator
 
 * Hardware: i7-7700K, 24GB Ram
