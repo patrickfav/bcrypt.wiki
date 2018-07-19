@@ -3,17 +3,6 @@
 The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 250 rounds are calculated per implementation, from there on up the rounds are halved, beginning with cost 12 using 200, cost 14 50 rounds, etc. 
 
 ### PC/x86
-#### Surface Pro 4
-
-* Hardware: [i5-6300U](https://ark.intel.com/products/88190/Intel-Core-i5-6300U-Processor-3M-Cache-up-to-3_00-GHz), 8GB Ram
-* Software: Java 1.8.0_172 (Oracle Corporation), Windows 10 (10.0)
-* Tool-Version: 0.4.0
-
-|              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
-| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
-| FavreBcrypt  |  7.08     ms |  26.15    ms |  51.47    ms |  105.71   ms |  275.55   ms |  557.4    ms |  1590.68  ms |  3029.48  ms |
-| JBcrypt      |  6.88     ms |  28.24    ms |  54.84    ms |  106.8    ms |  300.18   ms |  389.31   ms |  2038.58  ms |  3246.88  ms |
-| BC           |  6.38     ms |  24.67    ms |  49.58    ms |  94.81    ms |  283.87   ms |  350.12   ms |  1398.12  ms |  2785.76  ms |
 
 #### Desktop i7-7700K
 
@@ -38,6 +27,18 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 | FavreBcrypt  |  5.74     ms |  21.56    ms |  43.78    ms |  78.54    ms |  156.92   ms |  311.9    ms |  1250.94  ms |  2529.56  ms |
 | BC           |  5.13     ms |  24.22    ms |  37.14    ms |  73.43    ms |  147.87   ms |  293.07   ms |  1178.74  ms |  2347.36  ms |
 | JBcrypt      |  5.63     ms |  48.62    ms |  40.54    ms |  80.44    ms |  159.84   ms |  320.58   ms |  1288.32  ms |  2563.68  ms |
+
+#### Surface Pro 4
+
+* Hardware: [i5-6300U](https://ark.intel.com/products/88190/Intel-Core-i5-6300U-Processor-3M-Cache-up-to-3_00-GHz), 8GB Ram
+* Software: Java 1.8.0_172 (Oracle Corporation), Windows 10 (10.0)
+* Tool-Version: 0.4.0
+
+|              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+| FavreBcrypt  |  7.08     ms |  26.15    ms |  51.47    ms |  105.71   ms |  275.55   ms |  557.4    ms |  1590.68  ms |  3029.48  ms |
+| JBcrypt      |  6.88     ms |  28.24    ms |  54.84    ms |  106.8    ms |  300.18   ms |  389.31   ms |  2038.58  ms |  3246.88  ms |
+| BC           |  6.38     ms |  24.67    ms |  49.58    ms |  94.81    ms |  283.87   ms |  350.12   ms |  1398.12  ms |  2785.76  ms |
 
 ### Android
 
