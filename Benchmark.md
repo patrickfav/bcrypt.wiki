@@ -27,6 +27,18 @@ The timing values are for a single bcrypt hash in milliseconds.
 | JBcrypt      |  3.42     ms |  13.8     ms |  27.78    ms |  56.31    ms |  110.65   ms |  221.6    ms |  881.0    ms |  1759.64  ms |
 | BC           |  3.12     ms |  12.51    ms |  26.0     ms |  50.59    ms |  100.82   ms |  203.43   ms |  799.86   ms |  1601.0   ms |
 
+#### Notebook Lenovo T460p
+
+* Hardware: i5-6440HQ, 32GB Ram
+* Software: Java 1.8.0_172 (Oracle Corporation), Windows 10 (10.0)
+* Tool-Version: 0.4.0 (250 rounds max)
+
+|              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+| FavreBcrypt  |  5.74     ms |  21.56    ms |  43.78    ms |  78.54    ms |  156.92   ms |  311.9    ms |  1250.94  ms |  2529.56  ms |
+| BC           |  5.13     ms |  24.22    ms |  37.14    ms |  73.43    ms |  147.87   ms |  293.07   ms |  1178.74  ms |  2347.36  ms |
+| JBcrypt      |  5.63     ms |  48.62    ms |  40.54    ms |  80.44    ms |  159.84   ms |  320.58   ms |  1288.32  ms |  2563.68  ms |
+
 ### Android
 
 #### Samsung Galaxy S8+
