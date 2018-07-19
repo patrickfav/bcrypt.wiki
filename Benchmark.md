@@ -53,6 +53,19 @@ The timing values are for a single bcrypt hash in milliseconds.
 | JBcrypt      |  7.92     ms |  29.43    ms |  58.01    ms |  115.51   ms |  231.14   ms |  462.24   ms |  1856.24  ms |  4037.4   ms |
 | BC           |  10.06    ms |  37.38    ms |  76.74    ms |  152.87   ms |  300.66   ms |  600.19   ms |  2427.3   ms |  4793.96  ms |
 
+#### Samsung Note 8
+
+* Hardware: SM-N950F
+* Software: SDK 25, N950FXXS3BRB2, NMF26X, Linux (4.4.13-12472670)
+* Tool-Version: 0.4.0 (250 rounds max)
+
+|              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+| FavreBcrypt  |  7.7      ms |  28.67    ms |  56.69    ms |  112.75   ms |  224.94   ms |  449.4    ms |  1796.44  ms |  3594.04  ms |
+| JBcrypt      |  7.71     ms |  29.16    ms |  57.78    ms |  115.0    ms |  229.52   ms |  458.34   ms |  1834.66  ms |  3670.52  ms |
+| BC           |  9.3      ms |  35.57    ms |  70.58    ms |  140.66   ms |  280.91   ms |  560.98   ms |  2245.72  ms |  4504.68  ms |
+
+
 #### Pixel 2 SDK 27 Emulator
 
 * Hardware: i7-7700K, 24GB Ram
