@@ -81,8 +81,8 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 
 #### LG G5
 
-* Hardware: [bullhead](https://www.gsmarena.com/lg_nexus_5x-7556.php)
-* Software: SDK 27, OPM2.171018.029, Linux (3.18.31-perf-g25cc4c2-00017-gf51f86fa)
+* Hardware: [LG-H850](https://www.gsmarena.com/lg_g5-7815.php)
+* Software: SDK 24, 18082154383aa, Linux (3.10.73-gd5f156e7af96)
 * Tool-Version: 0.4.0 (250 rounds max)
 
 |              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
@@ -93,8 +93,8 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 
 #### Nexus 5X
 
-* Hardware: [LG-H850](https://www.gsmarena.com/lg_g5-7815.php)
-* Software: SDK 24, 18082154383aa, Linux (3.10.73-gd5f156e7af96)
+* Hardware: [bullhead](https://www.gsmarena.com/lg_nexus_5x-7556.php)
+* Software: SDK 27, OPM2.171018.029, Linux (3.18.31-perf-g25cc4c2-00017-gf51f86fa)
 * Tool-Version: 0.4.0 (250 rounds max)
 
 |              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
