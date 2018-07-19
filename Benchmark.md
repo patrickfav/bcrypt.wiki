@@ -5,7 +5,7 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 ### PC/x86
 #### Surface Pro 4
 
-* Hardware: i5-6300u, 8GB Ram
+* Hardware: [i5-6300U](https://ark.intel.com/products/88190/Intel-Core-i5-6300U-Processor-3M-Cache-up-to-3_00-GHz), 8GB Ram
 * Software: Java 1.8.0_172 (Oracle Corporation), Windows 10 (10.0)
 * Tool-Version: 0.4.0
 
@@ -17,7 +17,7 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 
 #### Desktop i7-7700K
 
-* Hardware: i7-7700K, 24GB Ram
+* Hardware: [i7-7700K](https://ark.intel.com/products/97129/Intel-Core-i7-7700K-Processor-8M-Cache-up-to-4_50-GHz), 24GB Ram
 * Software: Java 1.8.0_172 (Oracle Corporation), Windows 10 (10.0)
 * Tool-Version: 0.4.0 (250 rounds max)
 
