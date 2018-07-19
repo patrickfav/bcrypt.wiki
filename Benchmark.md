@@ -42,18 +42,6 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 
 ### Android
 
-#### Samsung Galaxy S8+
-
-* Hardware: [SM-G955F](https://www.gsmarena.com/samsung_galaxy_s8+-8523.php), 64GB 
-* Software: SDK 26, G955FXXU2CRF7, R16NW
-* Tool-Version: 0.4.0 (250 rounds max)
-
-|              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
-| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
-| FavreBcrypt  |  8.04     ms |  28.52    ms |  55.72    ms |  110.18   ms |  219.75   ms |  438.69   ms |  1760.12  ms |  3538.72  ms |
-| JBcrypt      |  7.92     ms |  29.43    ms |  58.01    ms |  115.51   ms |  231.14   ms |  462.24   ms |  1856.24  ms |  4037.4   ms |
-| BC           |  10.06    ms |  37.38    ms |  76.74    ms |  152.87   ms |  300.66   ms |  600.19   ms |  2427.3   ms |  4793.96  ms |
-
 #### Samsung Note 8
 
 * Hardware: [SM-N950F](https://www.gsmarena.com/samsung_galaxy_note8-8505.php)
@@ -65,6 +53,18 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 | FavreBcrypt  |  7.7      ms |  28.67    ms |  56.69    ms |  112.75   ms |  224.94   ms |  449.4    ms |  1796.44  ms |  3594.04  ms |
 | JBcrypt      |  7.71     ms |  29.16    ms |  57.78    ms |  115.0    ms |  229.52   ms |  458.34   ms |  1834.66  ms |  3670.52  ms |
 | BC           |  9.3      ms |  35.57    ms |  70.58    ms |  140.66   ms |  280.91   ms |  560.98   ms |  2245.72  ms |  4504.68  ms |
+
+#### Samsung Galaxy S8+
+
+* Hardware: [SM-G955F](https://www.gsmarena.com/samsung_galaxy_s8+-8523.php), 64GB 
+* Software: SDK 26, G955FXXU2CRF7, R16NW
+* Tool-Version: 0.4.0 (250 rounds max)
+
+|              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+| FavreBcrypt  |  8.04     ms |  28.52    ms |  55.72    ms |  110.18   ms |  219.75   ms |  438.69   ms |  1760.12  ms |  3538.72  ms |
+| JBcrypt      |  7.92     ms |  29.43    ms |  58.01    ms |  115.51   ms |  231.14   ms |  462.24   ms |  1856.24  ms |  4037.4   ms |
+| BC           |  10.06    ms |  37.38    ms |  76.74    ms |  152.87   ms |  300.66   ms |  600.19   ms |  2427.3   ms |  4793.96  ms |
 
 #### Pixel 2
 
@@ -78,6 +78,17 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 | JBcrypt      |  10.65    ms |  39.7     ms |  78.66    ms |  156.1    ms |  311.5    ms |  621.34   ms |  2481.62  ms |  4963.88  ms |
 | BC           |  14.65    ms |  57.34    ms |  114.48   ms |  228.04   ms |  454.45   ms |  908.46   ms |  3632.18  ms |  7267.24  ms |
 
+#### Pixel 1
+
+* Hardware: [](https://www.gsmarena.com/google_pixel-8346.php)
+* Software: SDK 27, PP4.180612.004, Linux (3.18.70-g520f6eb)
+* Tool-Version: 0.4.0 (250 rounds max)
+
+|              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+| FavreBcrypt  |  11.74    ms |  50.94    ms |  71.87    ms |  140.08   ms |  276.31   ms |  547.92   ms |  2190.28  ms |  4366.56  ms |
+| JBcrypt      |  11.36    ms |  45.98    ms |  73.52    ms |  160.7    ms |  284.31   ms |  565.24   ms |  2258.44  ms |  4507.68  ms |
+| BC           |  15.49    ms |  89.74    ms |  112.17   ms |  221.06   ms |  439.98   ms |  877.18   ms |  3510.62  ms |  7026.96  ms |
 
 #### LG G5
 
