@@ -1,3 +1,7 @@
+## Bcrypt Performance Micro Benchmark Comparison
+
+The timing values are for a single bcrypt hash in milliseconds. 
+
 ### PC/x86
 #### Surface Pro 4
 
