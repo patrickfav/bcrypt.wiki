@@ -65,6 +65,17 @@ The timing values are for a single bcrypt hash in milliseconds.
 | JBcrypt      |  7.71     ms |  29.16    ms |  57.78    ms |  115.0    ms |  229.52   ms |  458.34   ms |  1834.66  ms |  3670.52  ms |
 | BC           |  9.3      ms |  35.57    ms |  70.58    ms |  140.66   ms |  280.91   ms |  560.98   ms |  2245.72  ms |  4504.68  ms |
 
+#### Pixel 2
+
+* Hardware: walleye
+* Software: Android P DP4, PP4.180612.004, Linux (4.4.116-g5ec1df259c0f)
+* Tool-Version: 0.4.0 (250 rounds max)
+
+|              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+| FavreBcrypt  |  10.64    ms |  39.33    ms |  77.4     ms |  154.21   ms |  306.48   ms |  611.13   ms |  2442.48  ms |  4877.28  ms |
+| JBcrypt      |  10.65    ms |  39.7     ms |  78.66    ms |  156.1    ms |  311.5    ms |  621.34   ms |  2481.62  ms |  4963.88  ms |
+| BC           |  14.65    ms |  57.34    ms |  114.48   ms |  228.04   ms |  454.45   ms |  908.46   ms |  3632.18  ms |  7267.24  ms |
 
 #### Pixel 2 SDK 27 Emulator
 
