@@ -79,10 +79,22 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 | BC           |  14.65    ms |  57.34    ms |  114.48   ms |  228.04   ms |  454.45   ms |  908.46   ms |  3632.18  ms |  7267.24  ms |
 
 
-#### Nexus 5X
+#### LG G5
 
 * Hardware: [bullhead](https://www.gsmarena.com/lg_nexus_5x-7556.php)
-* Software: SDK 27, OPM2.171018.029, Linux (3.10.73-gd5f156e7af96)
+* Software: SDK 27, OPM2.171018.029, Linux (3.18.31-perf-g25cc4c2-00017-gf51f86fa)
+* Tool-Version: 0.4.0 (250 rounds max)
+
+|              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+| FavreBcrypt  |  7.41     ms |  27.4     ms |  56.74    ms |  117.75   ms |  241.93   ms |  490.57   ms |  1986.48  ms |  4005.96  ms |
+| JBcrypt      |  7.24     ms |  28.65    ms |  56.89    ms |  121.64   ms |  246.13   ms |  501.2    ms |  2019.62  ms |  4077.52  ms |
+| BC           |  9.83     ms |  40.52    ms |  82.1     ms |  169.95   ms |  343.74   ms |  703.77   ms |  2841.28  ms |  5694.52  ms |
+
+#### Nexus 5X
+
+* Hardware: [LG-H850](https://www.gsmarena.com/lg_g5-7815.php)
+* Software: SDK 24, 18082154383aa, Linux (3.10.73-gd5f156e7af96)
 * Tool-Version: 0.4.0 (250 rounds max)
 
 |              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
