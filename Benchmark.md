@@ -116,6 +116,19 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 | JBcrypt      |  36.08    ms |  142.58   ms |  284.33   ms |  567.27   ms |  1133.36  ms |  2265.74  ms |  9096.0   ms |  18125.28 ms |
 | BC           |  56.6     ms |  222.89   ms |  444.54   ms |  886.62   ms |  1773.0   ms |  3546.03  ms |  14178.62 ms |  28354.52 ms |
 
+#### Moto G (4G)
+
+* Hardware: [Moto G](https://www.gsmarena.com/motorola_moto_g_4g-6355.php)
+* Software: SDK 22, LPBS23.13-17.3-1,  Linux (3.4.42-g1bf0c10-00008-g04c189a)
+* Tool-Version: 0.4.0 (250 rounds max)
+
+
+|              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+| FavreBcrypt  |  50.5     ms |  180.92   ms |  356.87   ms |  707.67   ms |  1410.14  ms |  2807.7   ms |  11228.48 ms |  22422.16 ms |
+| JBcrypt      |  56.4     ms |  216.3    ms |  428.84   ms |  855.26   ms |  1706.08  ms |  3417.44  ms |  13632.92 ms |  27270.0  ms |
+| BC           |  76.16    ms |  295.14   ms |  586.58   ms |  1170.04  ms |  2340.07  ms |  4675.33  ms |  18694.74 ms |  37446.76 ms |
+
 #### Pixel 2 SDK 27 Emulator
 
 * Hardware: i7-7700K, 24GB Ram
