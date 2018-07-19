@@ -77,6 +77,20 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 | JBcrypt      |  10.65    ms |  39.7     ms |  78.66    ms |  156.1    ms |  311.5    ms |  621.34   ms |  2481.62  ms |  4963.88  ms |
 | BC           |  14.65    ms |  57.34    ms |  114.48   ms |  228.04   ms |  454.45   ms |  908.46   ms |  3632.18  ms |  7267.24  ms |
 
+
+#### Nexus 5X
+
+* Hardware: bullhead
+* Software: SDK 27, OPM2.171018.029, Linux (3.10.73-gd5f156e7af96)
+* Tool-Version: 0.4.0 (250 rounds max)
+
+|              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+| FavreBcrypt  |  31.03    ms |  104.66   ms |  77.34    ms |  186.39   ms |  810.8    ms |  1617.83  ms |  3860.78  ms |  8216.64  ms |
+| JBcrypt      |  28.02    ms |  39.69    ms |  149.22   ms |  265.72   ms |  841.09   ms |  1175.68  ms |  3763.7   ms |  7939.96  ms |
+| BC           |  50.06    ms |  128.4    ms |  202.93   ms |  408.63   ms |  1540.98  ms |  3086.58  ms |  6670.66  ms |  13826.56 ms |
+
+
 #### Pixel 2 SDK 27 Emulator
 
 * Hardware: i7-7700K, 24GB Ram
