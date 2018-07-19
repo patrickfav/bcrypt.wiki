@@ -1,6 +1,6 @@
 ## Bcrypt Performance Micro Benchmark Comparison
 
-The timing values are for a single bcrypt hash in milliseconds. 
+The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 250 rounds are calculated per implementation, from there on up the rounds are halved, beginning with cost 12 using 200, cost 14 50 rounds, etc. 
 
 ### PC/x86
 #### Surface Pro 4
