@@ -80,8 +80,8 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 
 #### Pixel 1
 
-* Hardware: [](https://www.gsmarena.com/google_pixel-8346.php)
-* Software: SDK 27, PP4.180612.004, Linux (3.18.70-g520f6eb)
+* Hardware: [sailfish](https://www.gsmarena.com/google_pixel-8346.php)
+* Software: SDK 27, OPM1.171019.012, Linux (3.18.70-g520f6eb)
 * Tool-Version: 0.4.0 (250 rounds max)
 
 |              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
