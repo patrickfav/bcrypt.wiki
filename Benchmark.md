@@ -29,7 +29,7 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 
 #### Notebook Lenovo T460p
 
-* Hardware: i5-6440HQ, 32GB Ram
+* Hardware: [i5-6440HQ](https://ark.intel.com/products/88962/Intel-Core-i5-6440HQ-Processor-6M-Cache-up-to-3_50-GHz), 32GB Ram
 * Software: Java 1.8.0_172 (Oracle Corporation), Windows 10 (10.0)
 * Tool-Version: 0.4.0 (250 rounds max)
 
@@ -43,7 +43,7 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 
 #### Samsung Galaxy S8+
 
-* Hardware: SM-G955F, 64GB 
+* Hardware: [SM-G955F](https://www.gsmarena.com/samsung_galaxy_s8+-8523.php), 64GB 
 * Software: SDK 26, G955FXXU2CRF7, R16NW
 * Tool-Version: 0.4.0 (250 rounds max)
 
@@ -55,7 +55,7 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 
 #### Samsung Note 8
 
-* Hardware: SM-N950F
+* Hardware: [SM-N950F](https://www.gsmarena.com/samsung_galaxy_note8-8505.php)
 * Software: SDK 25, N950FXXS3BRB2, NMF26X, Linux (4.4.13-12472670)
 * Tool-Version: 0.4.0 (250 rounds max)
 
@@ -67,7 +67,7 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 
 #### Pixel 2
 
-* Hardware: walleye
+* Hardware: [walleye](https://www.gsmarena.com/google_pixel_2-8733.php)
 * Software: Android P DP4, PP4.180612.004, Linux (4.4.116-g5ec1df259c0f)
 * Tool-Version: 0.4.0 (250 rounds max)
 
@@ -80,7 +80,7 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 
 #### Nexus 5X
 
-* Hardware: bullhead
+* Hardware: [bullhead](https://www.gsmarena.com/lg_nexus_5x-7556.php)
 * Software: SDK 27, OPM2.171018.029, Linux (3.10.73-gd5f156e7af96)
 * Tool-Version: 0.4.0 (250 rounds max)
 
@@ -93,7 +93,7 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 
 #### Moto G5
 
-* Hardware: cedric
+* Hardware: [cedric](https://www.gsmarena.com/motorola_moto_g5-8454.php)
 * Software: SDK 24, NPPS25.137-72-4
 * Tool-Version: 0.4.0 (250 rounds max)
 
