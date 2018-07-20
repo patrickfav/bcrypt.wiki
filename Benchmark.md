@@ -36,9 +36,9 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 
 |              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
 | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
-| FavreBcrypt  |  7.08     ms |  26.15    ms |  51.47    ms |  105.71   ms |  275.55   ms |  557.4    ms |  1590.68  ms |  3029.48  ms |
-| JBcrypt      |  6.88     ms |  28.24    ms |  54.84    ms |  106.8    ms |  300.18   ms |  389.31   ms |  2038.58  ms |  3246.88  ms |
-| BC           |  6.38     ms |  24.67    ms |  49.58    ms |  94.81    ms |  283.87   ms |  350.12   ms |  1398.12  ms |  2785.76  ms |
+| FavreBcrypt  |  6.26     ms |  22.99    ms |  41.97    ms |  95.91    ms |  210.6    ms |  354.71   ms |  1413.58  ms |  2715.72  ms |
+| JBcrypt      |  6.18     ms |  21.58    ms |  42.64    ms |  100.27   ms |  187.34   ms |  371.55   ms |  1385.62  ms |  2802.0   ms |
+| BC           |  5.06     ms |  19.38    ms |  38.87    ms |  97.2     ms |  160.03   ms |  322.63   ms |  1257.66  ms |  2496.52  ms |
 
 ### Android
 
