@@ -25,8 +25,8 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 |              |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
 | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
 | FavreBcrypt  |  5.74     ms |  21.56    ms |  43.78    ms |  78.54    ms |  156.92   ms |  311.9    ms |  1250.94  ms |  2529.56  ms |
-| BC           |  5.13     ms |  24.22    ms |  37.14    ms |  73.43    ms |  147.87   ms |  293.07   ms |  1178.74  ms |  2347.36  ms |
 | JBcrypt      |  5.63     ms |  48.62    ms |  40.54    ms |  80.44    ms |  159.84   ms |  320.58   ms |  1288.32  ms |  2563.68  ms |
+| BC           |  5.13     ms |  24.22    ms |  37.14    ms |  73.43    ms |  147.87   ms |  293.07   ms |  1178.74  ms |  2347.36  ms |
 
 #### Surface Pro 4
 
