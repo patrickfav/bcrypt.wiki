@@ -1,6 +1,6 @@
 # Favre OpenBSD BCrypt Test Vectors (v1)
 
-Since there are no official test vectors, I created some as reference for this implementation:
+Since there are no official test vectors, I created some as reference for this implementation. It may be used to check other implementation or compatibility between this implementation and others.
 
 The used model is:
 
