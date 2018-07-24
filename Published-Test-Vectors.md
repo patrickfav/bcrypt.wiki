@@ -2,22 +2,15 @@
 
 Since there are no official test vectors, I created some as reference for this implementation. It may be used to check other implementation or compatibility between this implementation and others.
 
-The used model is:
+The format of the test data is
 
 ```java
-public final class TestEntry{
-    final String plainPw;
-    final int cost;
-    final String radix64Salt;
-    final String hash;
-
-    public TestEntry(String plainPw, int cost, String radix64Salt, String hash) {
-        this.plainPw = plainPw;
-        this.cost = cost;
-        this.radix64Salt = radix64Salt;
-        this.hash = hash;
-    }
-}
+TestEntry(
+    String plainPw, // password encoded as string
+    int cost, // the log working factor (4-31)
+    String radix64Salt, // the 16 byte salt encoded in the OpenBSD radix64 encoding 
+    String hash // the hash in the modular crypt format: ${identifier}${cost-factor}${16-bytes-salt-radix64}{23-bytes-hash-radix64}
+)
 ```
 
 ## Test Vectors
