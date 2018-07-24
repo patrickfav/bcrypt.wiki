@@ -1,4 +1,4 @@
-# Favre Test Vectors (v1)
+# Favre OpenBSD BCrypt Test Vectors (v1)
 
 Since there are no official test vectors, I created some as reference for this implementation:
 
