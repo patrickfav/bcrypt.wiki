@@ -17,7 +17,7 @@ All strings are [escaped for Java](https://docs.oracle.com/javase/tutorial/java/
 
 ## Test Vectors
 
-This is version 1 (5f892039) of the test vector suite.
+This is version 1 (`5f89203`) of the test vector suite.
 
 ### Empty Password and same Salt
 
@@ -108,7 +108,7 @@ This is version 1 (5f892039) of the test vector suite.
     new TestEntry("電电電島岛島兔兔兎龜龟亀國国国區区区", 4, "wU4/0i1TmNl2u.1jIwBX.u", "$2a$04$wU4/0i1TmNl2u.1jIwBX.uZUaOL3Rc5ID7nlQRloQh6q5wwhV/zLW"),
     new TestEntry("诶比伊艾弗豆贝尔维吾艾尺开艾丝维贼德", 4, "P4kreGLhCd26d4WIy7DJXu", "$2a$04$P4kreGLhCd26d4WIy7DJXusPkhxLvBouzV6OXkL5EB0jux0osjsry"),
 
-### Edge Case Salts
+### Special Case Salts
     // zero byte salts
     new TestEntry("-O_=*N!2JP", 4, "......................", "$2a$04$......................JjuKLOX9OOwo5PceZZXSkaLDvdmgb82"),
     new TestEntry("7B[$Q<4b>U", 5, "......................", "$2a$05$......................DRiedDQZRL3xq5A5FL8y7/6NM8a2Y5W"),
