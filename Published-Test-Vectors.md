@@ -13,6 +13,8 @@ TestEntry(
 )
 ```
 
+All strings are [escaped for Java](https://docs.oracle.com/javase/tutorial/java/data/characters.html) (e.g. `"` will be escaped as `\"` and `\` as `\\`). You can use [tools like this](https://www.freeformatter.com/java-dotnet-escape.html), to get the raw text.
+
 ## Test Vectors
 
 This is version 1 (5f892039) of the test vector suite.
