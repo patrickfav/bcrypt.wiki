@@ -200,9 +200,10 @@ BcryptBenchmark.benchmarkFavreBcrypt       8  avgt    3    21,416 ±  5,749  ms/
 BcryptBenchmark.benchmarkFavreBcrypt      10  avgt    3    84,175 ±  4,537  ms/op
 BcryptBenchmark.benchmarkFavreBcrypt      12  avgt    3   335,873 ± 16,492  ms/op
 BcryptBenchmark.benchmarkFavreBcrypt      14  avgt    3  1345,438 ± 40,216  ms/op
-BcryptBenchmark.benchmarkJBcrypt           6  avgt    3     5,586 ±  1,327  ms/op
-BcryptBenchmark.benchmarkJBcrypt           8  avgt    3    21,630 ±  3,301  ms/op
-BcryptBenchmark.benchmarkJBcrypt          10  avgt    3    85,561 ±  2,912  ms/op
-BcryptBenchmark.benchmarkJBcrypt          12  avgt    3   342,078 ±  6,603  ms/op
-BcryptBenchmark.benchmarkJBcrypt          14  avgt    3  1368,890 ± 15,884  ms/op
+BcryptBenchmark.benchmarkJBcrypt           5  avgt    3     2,781 ±    0,267  ms/op
+BcryptBenchmark.benchmarkJBcrypt           6  avgt    3     5,455 ±    0,077  ms/op
+BcryptBenchmark.benchmarkJBcrypt           8  avgt    3    21,533 ±    0,833  ms/op
+BcryptBenchmark.benchmarkJBcrypt          10  avgt    3    85,868 ±    8,942  ms/op
+BcryptBenchmark.benchmarkJBcrypt          12  avgt    3   407,800 ± 2012,131  ms/op
+BcryptBenchmark.benchmarkJBcrypt          14  avgt    3  1363,622 ±   11,306  ms/op
 ```
