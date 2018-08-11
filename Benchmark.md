@@ -186,3 +186,23 @@ BcryptBenchmark.benchmarkJBcryptLog           8  avgt    3   13,222 ±  0,135  m
 BcryptBenchmark.benchmarkJBcryptLog          10  avgt    3   52,583 ±  1,449  ms/op
 BcryptBenchmark.benchmarkJBcryptLog          12  avgt    3  209,182 ±  4,118  ms/op
 ```
+
+#### Surface Pro 4 (i5-6440HQ)
+
+```
+# JMH version: 1.21
+# VM version: JDK 1.8.0_172, Java HotSpot(TM) 64-Bit Server VM, 25.172-b11
+
+Benchmark                             (cost)  Mode  Cnt     Score    Error  Units
+BcryptBenchmark.benchmarkFavreBcrypt       5  avgt    3     2,736 ±  0,424  ms/op
+BcryptBenchmark.benchmarkFavreBcrypt       6  avgt    3     5,378 ±  0,450  ms/op
+BcryptBenchmark.benchmarkFavreBcrypt       8  avgt    3    21,416 ±  5,749  ms/op
+BcryptBenchmark.benchmarkFavreBcrypt      10  avgt    3    84,175 ±  4,537  ms/op
+BcryptBenchmark.benchmarkFavreBcrypt      12  avgt    3   335,873 ± 16,492  ms/op
+BcryptBenchmark.benchmarkFavreBcrypt      14  avgt    3  1345,438 ± 40,216  ms/op
+BcryptBenchmark.benchmarkJBcrypt           6  avgt    3     5,586 ±  1,327  ms/op
+BcryptBenchmark.benchmarkJBcrypt           8  avgt    3    21,630 ±  3,301  ms/op
+BcryptBenchmark.benchmarkJBcrypt          10  avgt    3    85,561 ±  2,912  ms/op
+BcryptBenchmark.benchmarkJBcrypt          12  avgt    3   342,078 ±  6,603  ms/op
+BcryptBenchmark.benchmarkJBcrypt          14  avgt    3  1368,890 ± 15,884  ms/op
+```
