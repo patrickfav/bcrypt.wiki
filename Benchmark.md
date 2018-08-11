@@ -151,3 +151,38 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 | FavreBcrypt  |  6.56     ms |  15.16    ms |  30.41    ms |  58.9     ms |  120.32   ms |  234.25   ms |  941.22   ms |  1805.56  ms |
 | JBcrypt      |  3.86     ms |  15.56    ms |  30.02    ms |  60.78    ms |  122.66   ms |  242.26   ms |  961.44   ms |  1830.48  ms |
 | BC           |  4.64     ms |  17.95    ms |  36.48    ms |  72.56    ms |  146.56   ms |  286.69   ms |  1098.52  ms |  2149.92  ms |
+
+## JMH Benchmarks
+
+The sub-module `benchmark-jmh` contains a simple JMH micro benchmark suite.
+
+### PC/x86
+
+#### Desktop i7-7700K
+Win 10
+
+```
+# JMH version: 1.21
+# VM version: JDK 1.8.0_172, Java HotSpot(TM) 64-Bit Server VM, 25.172-b11
+# Run complete. Total time: 00:10:31
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+Benchmark                                (cost)  Mode  Cnt    Score    Error  Units
+BcryptBenchmark.benchmarkBcBcryptLog          5  avgt    3    1,592 ±  0,036  ms/op
+BcryptBenchmark.benchmarkBcBcryptLog          8  avgt    3   12,488 ±  0,078  ms/op
+BcryptBenchmark.benchmarkBcBcryptLog         10  avgt    3   49,857 ±  0,269  ms/op
+BcryptBenchmark.benchmarkBcBcryptLog         12  avgt    3  200,578 ± 25,269  ms/op
+BcryptBenchmark.benchmarkFavreBcryptLog       5  avgt    3    1,759 ±  0,208  ms/op
+BcryptBenchmark.benchmarkFavreBcryptLog       8  avgt    3   13,599 ±  0,297  ms/op
+BcryptBenchmark.benchmarkFavreBcryptLog      10  avgt    3   54,062 ±  0,635  ms/op
+BcryptBenchmark.benchmarkFavreBcryptLog      12  avgt    3  215,526 ±  6,247  ms/op
+BcryptBenchmark.benchmarkJBcryptLog           5  avgt    3    1,774 ±  0,143  ms/op
+BcryptBenchmark.benchmarkJBcryptLog           8  avgt    3   13,222 ±  0,135  ms/op
+BcryptBenchmark.benchmarkJBcryptLog          10  avgt    3   52,583 ±  1,449  ms/op
+BcryptBenchmark.benchmarkJBcryptLog          12  avgt    3  209,182 ±  4,118  ms/op
+```
