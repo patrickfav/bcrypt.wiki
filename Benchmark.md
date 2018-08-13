@@ -187,7 +187,38 @@ BcryptBenchmark.benchmarkJBcryptLog          10  avgt    3   52,583 ±  1,449  m
 BcryptBenchmark.benchmarkJBcryptLog          12  avgt    3  209,182 ±  4,118  ms/op
 ```
 
-#### Surface Pro 4 (i5-6440HQ)
+#### T460p (i5-6440HQ)
+```
+# JMH version: 1.21
+# VM version: JDK 1.8.0_172, Java HotSpot(TM) 64-Bit Server VM, 25.172-b11
+# Warmup: 2 iterations, 5 s each
+# Measurement: 3 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+
+Benchmark                             (cost)  Mode  Cnt     Score     Error  Units
+BcryptBenchmark.benchmarkBcBcrypt          5  avgt    3     2,376 ±   0,263  ms/op
+BcryptBenchmark.benchmarkBcBcrypt          6  avgt    3     4,814 ±   3,855  ms/op
+BcryptBenchmark.benchmarkBcBcrypt          8  avgt    3    19,985 ±  11,735  ms/op
+BcryptBenchmark.benchmarkBcBcrypt         10  avgt    3    76,259 ±  13,979  ms/op
+BcryptBenchmark.benchmarkBcBcrypt         12  avgt    3   305,592 ±  28,062  ms/op
+BcryptBenchmark.benchmarkBcBcrypt         14  avgt    3  1220,479 ± 136,330  ms/op
+BcryptBenchmark.benchmarkFavreBcrypt       5  avgt    3     2,635 ±   0,712  ms/op
+BcryptBenchmark.benchmarkFavreBcrypt       6  avgt    3     5,219 ±   1,119  ms/op
+BcryptBenchmark.benchmarkFavreBcrypt       8  avgt    3    20,340 ±   1,963  ms/op
+BcryptBenchmark.benchmarkFavreBcrypt      10  avgt    3    81,841 ±   1,818  ms/op
+BcryptBenchmark.benchmarkFavreBcrypt      12  avgt    3   322,325 ±  35,615  ms/op
+BcryptBenchmark.benchmarkFavreBcrypt      14  avgt    3  1354,536 ± 204,433  ms/op
+BcryptBenchmark.benchmarkJBcrypt           5  avgt    3     2,746 ±   0,738  ms/op
+BcryptBenchmark.benchmarkJBcrypt           6  avgt    3     5,321 ±   2,289  ms/op
+BcryptBenchmark.benchmarkJBcrypt           8  avgt    3    20,993 ±   8,999  ms/op
+BcryptBenchmark.benchmarkJBcrypt          10  avgt    3    87,351 ±  64,060  ms/op
+BcryptBenchmark.benchmarkJBcrypt          12  avgt    3   335,343 ± 160,473  ms/op
+BcryptBenchmark.benchmarkJBcrypt          14  avgt    3  1319,662 ± 587,548  ms/op
+```
+
+#### Surface Pro 4 (i5-6300u)
 
 ```
 # JMH version: 1.21
