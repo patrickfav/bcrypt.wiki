@@ -40,6 +40,20 @@ The timing values are for a single bcrypt hash in milliseconds. Until cost 11, 2
 | JBcrypt      |  6.18     ms |  21.58    ms |  42.64    ms |  100.27   ms |  187.34   ms |  371.55   ms |  1385.62  ms |  2802.0   ms |
 | BC           |  5.06     ms |  19.38    ms |  38.87    ms |  97.2     ms |  160.03   ms |  322.63   ms |  1257.66  ms |  2496.52  ms |
 
+#### MacBook M1 Pro
+
+* Hardware: M1 Pro, 32G Ram
+* Software: Java temurin-1.8.0_362, MacOS 13.2
+* Tool-Version: 0.10.1
+
+|              |  cost 4      |  cost 6      |  cost 8      |  cost 9      |  cost 10     |  cost 11     |  cost 12     |  cost 14     |  cost 15     |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+| JBcrypt      |  1.53     ms |  5.6      ms |  21.59    ms |  41.66    ms |  83.48    ms |  170.68   ms |  331.73   ms |  1326.18  ms |  2648.52  ms |
+| BC           |  1.38     ms |  5.3      ms |  20.6     ms |  40.32    ms |  78.92    ms |  157.67   ms |  317.94   ms |  1260.5   ms |  2521.36  ms |
+| FavreBcrypt  |  1.63     ms |  5.99     ms |  21.9     ms |  41.17    ms |  82.14    ms |  164.42   ms |  328.5    ms |  1312.58  ms |  2621.8   ms |
+
+
+
 ### Android
 
 #### Samsung Note 8
